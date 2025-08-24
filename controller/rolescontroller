@@ -1,0 +1,17 @@
+const  { Roles } = require("../Models/rolesmodel")
+
+
+
+
+const createrole = async (data)=>{
+    const x = await Roles.create(data)
+    return x.dataValues
+}
+
+
+
+module.exports = {
+createrole
+}
+
+
